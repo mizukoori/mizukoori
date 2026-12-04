@@ -6,11 +6,11 @@ Hopefully, I haven't been slacking off.
 <!--START_SECTION:waka-->
 
 ```txt
-Other          8 hrs 7 mins          ██████████████▓░░░░░░░░░░   58.41 %
-Markdown       4 hrs 46 mins         ████████▓░░░░░░░░░░░░░░░░   34.38 %
-Image (jpeg)   22 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.72 %
-YAML           20 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.40 %
-JSON           7 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.87 %
+Other          9 hrs 27 mins         █████████████████▓░░░░░░░   71.28 %
+Markdown       2 hrs 55 mins         █████▓░░░░░░░░░░░░░░░░░░░   22.08 %
+Image (jpeg)   22 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.85 %
+YAML           20 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.52 %
+JSON           7 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.91 %
 ```
 
 <!--END_SECTION:waka-->
