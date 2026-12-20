@@ -6,11 +6,8 @@ Hopefully, I haven't been slacking off.
 <!--START_SECTION:waka-->
 
 ```txt
-Other      10 hrs 7 mins         █████████████████████▒░░░   85.57 %
-Python     55 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   07.88 %
-Text       22 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.12 %
-JSON       16 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.35 %
-Markdown   6 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.89 %
+Other   7 hrs                 ████████████████████████▓   99.26 %
+JSON    3 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.74 %
 ```
 
 <!--END_SECTION:waka-->
